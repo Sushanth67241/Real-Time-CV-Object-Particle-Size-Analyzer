@@ -1,1 +1,6 @@
 opencv-python
+ultralytics
+streamlit
+plotly
+pandas
+numpy
